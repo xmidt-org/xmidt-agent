@@ -76,8 +76,8 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/tinylib/msgp v1.6.5 h1:iAH6XTP7BpzErjBZlujJQXxA+GmRi2YWs6M4KdLtNbE=
 github.com/tinylib/msgp v1.6.5/go.mod h1:RSp0LW9oSxFut3KzESt5Voq4GVWyS+PSulT77roAqEA=
-github.com/xmidt-org/arrange v0.5.11 h1:NwCxEslt8sRN5fCmIsoH3CRu3cVzJhH9QaXSE22DZwg=
-github.com/xmidt-org/arrange v0.5.11/go.mod h1:zzwq31pHeUBocqUCu+91QNNnhJK2CoEVGhlQFsbouO0=
+github.com/xmidt-org/arrange v0.5.12 h1:gkMOO6KPbLgmeguawnM9HAur8SsIO4pia+5gZnmNlhc=
+github.com/xmidt-org/arrange v0.5.12/go.mod h1:zzwq31pHeUBocqUCu+91QNNnhJK2CoEVGhlQFsbouO0=
 github.com/xmidt-org/eventor v1.0.52 h1:vSYgCfIxFwpGxsAkzbEP8kc3QaPA3ERrgwb9FvH0Z7k=
 github.com/xmidt-org/eventor v1.0.52/go.mod h1:7h3vQdzWfSxq1Icdg5oGAzuYL+efm20UnZIRLyimL+g=
 github.com/xmidt-org/httpaux v0.4.6 h1:EavMWP4BAmk+1VAThMhXW2YdUpfTDbIyydz/mCmZKEI=
