@@ -14,7 +14,7 @@ require (
 	github.com/lestrrat-go/jwx/v2 v2.1.7
 	github.com/stretchr/testify v1.12.1
 	github.com/tinylib/msgp v1.6.5
-	github.com/xmidt-org/arrange v0.5.11
+	github.com/xmidt-org/arrange v0.5.12
 	github.com/xmidt-org/eventor v1.0.52
 	github.com/xmidt-org/retry v0.0.9
 	github.com/xmidt-org/sallust v0.2.10
