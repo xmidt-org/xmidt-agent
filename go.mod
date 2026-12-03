@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/xmidt-agent instead.
 module github.com/xmidt-org/xmidt-agent
 
 go 1.26.5
